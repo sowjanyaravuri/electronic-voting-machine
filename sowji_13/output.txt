@@ -1,0 +1,17 @@
+Time=0 | Candidate1=0 | Candidate2=0 | Candidate3=0 | Candidate4=0 | VoteCast=0
+Time=15 | Candidate1=1 | Candidate2=0 | Candidate3=0 | Candidate4=0 | VoteCast=1
+Time=35 | Candidate1=1 | Candidate2=1 | Candidate3=0 | Candidate4=0 | VoteCast=1
+Time=55 | Candidate1=2 | Candidate2=1 | Candidate3=0 | Candidate4=0 | VoteCast=1
+Time=75 | Candidate1=2 | Candidate2=1 | Candidate3=1 | Candidate4=0 | VoteCast=1
+Time=95 | Candidate1=2 | Candidate2=2 | Candidate3=1 | Candidate4=0 | VoteCast=1
+Time=115 | Candidate1=3 | Candidate2=2 | Candidate3=1 | Candidate4=0 | VoteCast=1
+Time=135 | Candidate1=3 | Candidate2=2 | Candidate3=1 | Candidate4=1 | VoteCast=1
+
+--------------------------------
+FINAL VOTING RESULTS
+--------------------------------
+Candidate 1 = 3 votes
+Candidate 2 = 2 votes
+Candidate 3 = 1 votes
+Candidate 4 = 1 votes
+--------------------------------
